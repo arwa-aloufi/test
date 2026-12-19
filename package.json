@@ -1,0 +1,40 @@
+{
+  "name": "academic-credentials-registry",
+  "version": "1.0.0",
+  "description": "Blockchain-based academic credentials registry",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "coverage": "hardhat test --coverage",
+    "abi": "hardhat run scripts/export-abi.js",
+    "gas": "hardhat run scripts/gas-benchmark.js",
+    "postinstall": "node scripts/patch-hardhat-zod.js",
+    "test:tooling": "node scripts/check-tooling.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.7",
+    "@nomicfoundation/hardhat-ethers-chai-matchers": "^3.0.14",
+    "@nomicfoundation/hardhat-mocha": "^4.0.2",
+    "@nomicfoundation/hardhat-network-helpers": "^3.0.12",
+    "@nomicfoundation/hardhat-verify": "^3.1.6",
+    "chai": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "ethers": "^6.14.0",
+    "hardhat": "^3.25.0",
+    "mocha": "^12.0.3"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "overrides": {
+    "glob": "^15.0.8",
+    "minimatch": "^11.0.18",
+    "ws": "^8.23.4",
+    "zod": "^4.6.7",
+    "@nomicfoundation/hardhat-zod-utils": "3.0.9"
+  }
+}

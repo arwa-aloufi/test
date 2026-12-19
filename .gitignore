@@ -1,0 +1,37 @@
+
+# Node.js dependencies
+node_modules/
+.npm-cache/
+
+# Hardhat generated files
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain-types/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local private documents
+private-certificates/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.venv-audit/
+.venv-verify/
+.cache/
