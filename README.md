@@ -609,12 +609,4 @@ insufficient. Never commit deployment keys or use them for frontend signing.
 | Raghad | TBD | Deployment and Web3 Integration |
 | Shaden | TBD | Streamlit User Interface |
 
-Replace placeholders with the actual team details. For a clean source package,
-exclude installed libraries, virtual environments, generated build/coverage
-outputs, `.env`, private PDFs, and issuance storage. Keep `./package-lock.json`
-and the frontend ABI. Install dependencies after extraction.
 
-The source package alone is not the complete Blackboard submission. Include the
-separate report PDF and the required repository/explorer-link text file.
-Preserve local configuration and issuance storage when updating an existing
-installation; an empty source package does not migrate historical identity data.
