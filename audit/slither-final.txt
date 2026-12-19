@@ -1,0 +1,10 @@
+'npx hardhat clean' running (wd: C:\Users\USER\Desktop\Programming_Projects\Academic-Credentials-Registry)
+'npx hardhat clean --global' running (wd: C:\Users\USER\Desktop\Programming_Projects\Academic-Credentials-Registry)
+'npx hardhat compile --force' running (wd: C:\Users\USER\Desktop\Programming_Projects\Academic-Credentials-Registry)
+INFO:Detectors:
+Detector: timestamp
+CredentialVerification.getCredential(bytes32) (contracts/CredentialVerification.sol#36-51) uses timestamp for comparisons
+	Dangerous comparisons:
+	- credentials[credentialId].issuer == address(0) (contracts/CredentialVerification.sol#44-45)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Slither:. analyzed (6 contracts with 102 detectors), 1 result(s) found

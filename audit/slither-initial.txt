@@ -1,0 +1,30 @@
+'npx hardhat clean' running (wd: C:\Users\USER\Desktop\Programming_Projects\Academic-Credentials-Registry)
+'npx hardhat clean --global' running (wd: C:\Users\USER\Desktop\Programming_Projects\Academic-Credentials-Registry)
+'npx hardhat compile --force' running (wd: C:\Users\USER\Desktop\Programming_Projects\Academic-Credentials-Registry)
+INFO:Detectors:
+Detector: incorrect-equality
+CredentialVerification.getCredential(bytes32) (contracts/CredentialVerification.sol#13-16) uses a dangerous strict equality:
+	- credentials[credentialId].status == CredentialStatus.NotIssued (contracts/CredentialVerification.sol#14)
+CredentialAccess.onlyCredentialIssuer(bytes32) (contracts/CredentialAccess.sol#8-12) uses a dangerous strict equality:
+	- credentials[id].status == CredentialStatus.NotIssued (contracts/CredentialAccess.sol#9)
+CredentialVerification.verifyCredential(bytes32,bytes32) (contracts/CredentialVerification.sol#6-12) uses a dangerous strict equality:
+	- c.status == CredentialStatus.NotIssued (contracts/CredentialVerification.sol#8)
+CredentialVerification.verifyCredential(bytes32,bytes32) (contracts/CredentialVerification.sol#6-12) uses a dangerous strict equality:
+	- c.status == CredentialStatus.Revoked (contracts/CredentialVerification.sol#10)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dangerous-strict-equalities
+INFO:Detectors:
+Detector: timestamp
+CredentialVerification.verifyCredential(bytes32,bytes32) (contracts/CredentialVerification.sol#6-12) uses timestamp for comparisons
+	Dangerous comparisons:
+	- c.status == CredentialStatus.NotIssued (contracts/CredentialVerification.sol#8)
+	- c.documentHash != documentHash (contracts/CredentialVerification.sol#9)
+	- c.status == CredentialStatus.Revoked (contracts/CredentialVerification.sol#10)
+CredentialVerification.getCredential(bytes32) (contracts/CredentialVerification.sol#13-16) uses timestamp for comparisons
+	Dangerous comparisons:
+	- credentials[credentialId].status == CredentialStatus.NotIssued (contracts/CredentialVerification.sol#14)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: immutable-states
+CredentialData.admin (contracts/CredentialData.sol#14) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+INFO:Slither:. analyzed (6 contracts with 102 detectors), 7 result(s) found
